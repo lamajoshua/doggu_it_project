@@ -1,0 +1,2 @@
+# doggu_it_project
+AIを使ってウェブアプリケーション開発授業
